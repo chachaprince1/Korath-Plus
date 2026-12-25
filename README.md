@@ -2,15 +2,23 @@
 
 Korath Plus expands Korath's original-engine Shandalar 2016 build with more cards, supported mechanics, bug fixes, and better reliability on modern Windows. 
 
-1. Download the ZIP with the big link above.
-2. Right-click the ZIP, choose **Properties**, tick **Unblock** if you see it, and click **OK**.
-3. Right-click the ZIP and choose **Extract All...** to any normal folder, such as your Desktop.
-4. Open the extracted **Korath Plus** folder and double-click **Play Shandalar.cmd**.
-5. If it doesn't start, double-click **Diagnose Shandalar.cmd** in the same folder.
+# [⬇️ Click here to get the newest version](https://github.com/chachaprince1/Korath-Plus/releases/latest)
+
+This is the whole game, for Windows.
+
+## How to install
+
+1. Click the big link above. On the page that opens, click the big download link at the top.
+2. Open your **Downloads** folder and find the file whose name starts with **PLAYABLE-GAME-Korath-Plus**.
+3. Right-click it and choose **Properties**. If you see a box called **Unblock** at the bottom, tick it. Click **OK**.
+4. Right-click it again, choose **Extract All...**, then click **Extract**.
+5. In the folder that opens, open **Korath Plus**.
+6. Double-click **Korath Plus Mod Launcher.exe**.
+7. Pick a mod, or click **No, I just want Korath+** for the normal game. Have fun!
+
+If the game doesn't start, double-click **Diagnose Shandalar.cmd** in the same folder.
 
 > Don't use GitHub's green **Code → Download ZIP** button. It doesn't contain the game.
-
-[Check out the Releases](https://github.com/chachaprince1/Korath-Plus/releases/)
 
 <details>
 <summary><strong>Developers and AI collaborators only — click to open</strong></summary>
