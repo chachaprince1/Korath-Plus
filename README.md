@@ -20,6 +20,10 @@ If the game doesn't start, double-click **Diagnose Shandalar.cmd** in the same f
 
 > Don't use GitHub's green **Code → Download ZIP** button. It doesn't contain the game.
 
+## Want to help?
+
+Message me on Reddit for access, or [open an issue](https://github.com/chachaprince1/Korath-Plus/issues/new) here and say you'd like to help. No coding experience needed.
+
 <details>
 <summary><strong>Developers and AI collaborators only — click to open</strong></summary>
 
