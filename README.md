@@ -9,11 +9,11 @@ This is the whole game, for Windows.
 ## How to install
 
 1. Click the big link above. On the page that opens, click the big download link at the top.
-2. Open your **Downloads** folder and find **Korath-Plus-v0.4.1-FULL-GAME**.
+2. Open your **Downloads** folder and find **Korath-Plus-v0.4.2-FULL-GAME**.
 3. Right-click it and choose **Properties**. If you see a box called **Unblock** at the bottom, tick it. Click **OK**.
-4. Right-click it again, choose **Extract All...**, then click **Extract**. This can take 15 minutes to an hour.
+4. Right-click it again, choose **Extract All...**, then click **Extract**. This takes a few minutes.
 5. In the folder that opens, open **Korath Plus**.
-6. Scroll down and double-click **Korath Plus Mod Launcher** (you may see .exe at the end).
+6. Scroll down and double-click **Korath Plus Mod Launcher** (you may see .exe at the end). The first time, it gets the game ready, which takes a few minutes. Keep its window open until it is done.
 7. Pick a mod, or click **No, I just want Korath+** for the normal game. Have fun!
 
 If the game doesn't start, double-click **Diagnose Shandalar.cmd** in the same folder.
