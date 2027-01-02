@@ -9,7 +9,7 @@ This is the whole game, for Windows.
 ## How to install
 
 1. Click the big link above. On the page that opens, click the big download link at the top.
-2. Open your **Downloads** folder and find **Korath-Plus-v0.4.2-FULL-GAME**.
+2. Open your **Downloads** folder and find **Korath-Plus-v0.4.3-FULL-GAME**.
 3. Right-click it and choose **Properties**. If you see a box called **Unblock** at the bottom, tick it. Click **OK**.
 4. Right-click it again, choose **Extract All...**, then click **Extract**. This takes a few minutes.
 5. In the folder that opens, open **Korath Plus**.
